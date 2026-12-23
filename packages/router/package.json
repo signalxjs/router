@@ -15,7 +15,7 @@
         "dist"
     ],
     "scripts": {
-        "build": "vite build && tsgo --emitDeclarationOnly",
+        "build": "vite build && tsc --emitDeclarationOnly",
         "dev": "vite build --watch"
     },
     "keywords": [
@@ -47,10 +47,10 @@
         "@sigx/runtime-core": "catalog:",
         "@sigx/runtime-dom": "catalog:",
         "@sigx/vite": "catalog:",
-        "@types/node": "^20.0.0",
+        "@types/node": "^26.6.12",
         "sigx": "catalog:",
-        "typescript": "^6.0.3",
-        "vite": "^8.0.3"
+        "typescript": "^7.0.2",
+        "vite": "^8.4.5"
     },
     "publishConfig": {
         "access": "public"
