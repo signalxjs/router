@@ -37,10 +37,10 @@
         "url": "https://github.com/signalxjs/router/issues"
     },
     "peerDependencies": {
-        "@sigx/reactivity": "catalog:",
-        "@sigx/runtime-core": "catalog:",
-        "@sigx/runtime-dom": "catalog:",
-        "sigx": "catalog:"
+        "@sigx/reactivity": "^1.0.0",
+        "@sigx/runtime-core": "^1.0.0",
+        "@sigx/runtime-dom": "^1.0.0",
+        "sigx": "^1.0.0"
     },
     "devDependencies": {
         "@sigx/reactivity": "catalog:",
